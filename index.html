@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Propuesta de Valor | Soluciones de Software</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="hero" id="inicio">
+      <nav class="nav container">
+        <a class="brand" href="#inicio" aria-label="Inicio">
+          <span class="brand-mark" aria-hidden="true">
+            <span class="chevron chevron-left"></span>
+            <span class="slashes">
+              <span></span>
+              <span></span>
+              <span></span>
+            </span>
+            <span class="chevron chevron-right"></span>
+          </span>
+          <span class="brand-text">Tu Empresa Tech</span>
+        </a>
+        <div class="nav-links">
+          <a href="#soluciones">Soluciones</a>
+          <a href="#metodologia">Metodología</a>
+          <a href="#contacto" class="btn btn-small">Agendar demo</a>
+        </div>
+      </nav>
+
+      <section class="hero-content container">
+        <div>
+          <p class="eyebrow">PROPUESTA DE VALOR COMERCIAL</p>
+          <h1>
+            Impulsamos tu negocio con soluciones de software diseñadas para
+            escalar
+          </h1>
+          <p class="lead">
+            Te presentamos un portafolio navegable para que conozcas cada
+            solución, su impacto y cómo puede adaptarse a tus objetivos.
+          </p>
+          <div class="hero-actions">
+            <a class="btn" href="#soluciones">Ver soluciones</a>
+            <a class="btn btn-secondary" href="#contacto">Hablar con un asesor</a>
+          </div>
+        </div>
+        <div class="hero-visual" aria-hidden="true">
+          <img
+            src="assets/illustrations/hero-architecture.svg"
+            alt=""
+            loading="lazy"
+          />
+        </div>
+      </section>
+    </header>
+
+    <main>
+      <section class="solutions container" id="soluciones">
+        <div class="section-heading">
+          <p class="eyebrow">NUESTRAS SOLUCIONES</p>
+          <h2>Explorá cada servicio y su propuesta de impacto</h2>
+        </div>
+
+        <div class="tabs" role="tablist" aria-label="Categorías de soluciones">
+          <button class="tab is-active" role="tab" aria-selected="true" data-filter="all">
+            Todas
+          </button>
+          <button class="tab" role="tab" aria-selected="false" data-filter="automatizacion">
+            Automatización
+          </button>
+          <button class="tab" role="tab" aria-selected="false" data-filter="datos">
+            Datos e IA
+          </button>
+          <button class="tab" role="tab" aria-selected="false" data-filter="experiencia">
+            Experiencia digital
+          </button>
+        </div>
+
+        <div class="solutions-grid">
+          <article class="solution-card" data-category="automatizacion">
+            <img src="assets/illustrations/workflow-automation.svg" alt="Ilustración de automatización" loading="lazy" />
+            <div>
+              <p class="pill">Automatización</p>
+              <h3>Automatización de procesos operativos</h3>
+              <p>
+                Reducimos tiempos manuales, errores y costos mediante flujos
+                digitales integrados.
+              </p>
+            </div>
+          </article>
+
+          <article class="solution-card" data-category="datos">
+            <img src="assets/illustrations/data-intelligence.svg" alt="Ilustración de analítica de datos" loading="lazy" />
+            <div>
+              <p class="pill">Datos e IA</p>
+              <h3>Inteligencia de negocio y analítica</h3>
+              <p>
+                Transformamos tus datos en paneles accionables para decisiones
+                más rápidas y precisas.
+              </p>
+            </div>
+          </article>
+
+          <article class="solution-card" data-category="experiencia">
+            <img src="assets/illustrations/customer-platform.svg" alt="Ilustración de experiencia digital" loading="lazy" />
+            <div>
+              <p class="pill">Experiencia digital</p>
+              <h3>Plataformas web y portales para clientes</h3>
+              <p>
+                Diseñamos experiencias modernas para convertir más visitas en
+                oportunidades reales.
+              </p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="methodology" id="metodologia">
+        <div class="container">
+          <div class="section-heading">
+            <p class="eyebrow">CÓMO TRABAJAMOS</p>
+            <h2>Un proceso simple, transparente y orientado a resultados</h2>
+          </div>
+          <div class="steps">
+            <article>
+              <span>01</span>
+              <h3>Descubrimiento</h3>
+              <p>Entendemos tu contexto, metas y retos de negocio.</p>
+            </article>
+            <article>
+              <span>02</span>
+              <h3>Diseño de solución</h3>
+              <p>Definimos alcance, arquitectura y plan de implementación.</p>
+            </article>
+            <article>
+              <span>03</span>
+              <h3>Entrega y evolución</h3>
+              <p>Implementamos, medimos y mejoramos continuamente.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="contact container" id="contacto">
+        <div>
+          <p class="eyebrow">SIGUIENTE PASO</p>
+          <h2>¿Querés una propuesta adaptada a tu empresa?</h2>
+          <p>
+            Compartinos tu objetivo principal y te preparamos una demo enfocada
+            en tus necesidades.
+          </p>
+        </div>
+        <a class="btn" href="mailto:ventas@tuempresa.com">Solicitar propuesta</a>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container">
+        <p>© 2026 Tu Empresa Tech · Soluciones de software a medida</p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
